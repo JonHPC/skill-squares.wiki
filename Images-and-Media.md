@@ -5,4 +5,5 @@
 <img width="926" alt="main-logo-gray-900" src="https://user-images.githubusercontent.com/34523493/193437169-0210e838-aadf-4fba-bb90-6385473725bb.png">
 <img width="1226" alt="skill-squares-1" src="https://user-images.githubusercontent.com/34523493/193437171-4e417bb2-d30b-4f40-8b1b-ae85febc62cb.png">
 <img width="604" alt="text-gray-900" src="https://user-images.githubusercontent.com/34523493/193437172-13376e6b-1829-47a0-b288-a56fff114c13.png">
-![skill-squares](https://user-images.githubusercontent.com/34523493/198690531-a15f138f-6430-4fc4-9f4e-0ab10f20ba3c.gif)
+<img width="600" alt="skill-squares-gif" src="https://user-images.githubusercontent.com/34523493/198690597-d63e363a-7159-44e1-b6a6-f75df5ec3788.gif">
+
